@@ -15,14 +15,14 @@
   "kv_namespaces": [
     {
       "binding": "OAUTH_KV",
-      "id": "08b3f3e2460d4f92a42b283d2617752e"
+    "id": "4b0e11b2373c47d492cfe0eca6fb15b7"
     }
   ],
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "yahoo_mcp",
-      "database_id": "28a6a2f4-a4da-472d-9913-4d17b6089f71",
+     "database_id": "b25609e1-2c12-4e4c-bd82-553d3f55928d",
       "migrations_dir": "migrations"
     }
   ],
